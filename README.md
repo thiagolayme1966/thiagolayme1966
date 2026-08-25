@@ -9,7 +9,7 @@ Olá, Me chamo thiago layme tenho 26 anos e sou de pernambuco. amo tecnologia e 
 
 ---
 
-### 🤖 Linguagens e Tecnologia  
+### 🤖 Linguagens e Tecnologias  
 
 <img align="left"
     alt="python"
