@@ -1,4 +1,4 @@
-# ☝️🤓 Thiago Layme
+#  Thiago Layme
 
 Olá, Me chamo Thiago Layme tenho 26 anos e sou de pernambuco. amo tecnologia e estou cursando cienciâs da computação pela Uninassau Paulista/PE.
 
