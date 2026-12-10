@@ -5,7 +5,7 @@ Em transição para me tornar um **Desenvolvedor Full Stack**, focando em aprend
 Atualmente aprimorando minhas habilidades em back-end com **Python** e interatividade no front-end com **JavaScript**.
 
 #### 🛠️ Tecnologias que já utilizo:
-- **Linguagens:** Python, JavaScript (ES6+)
+- **Linguagens:** Python (Flask), JavaScript (ES6+)
 - **Front-end:** HTML5, CSS3
 - **Dados & Integração:** JSON
 - **Ferramentas:** Git, GitHub, VS Code
